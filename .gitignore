@@ -1,0 +1,5 @@
+# I want to ignore all the node_modules because anyone can install it later
+node_modules
+
+# I will not share my secrets with anyone -- not github as well.
+.env
